@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uvraster"
+version = "0.1.0"
+description = "Render textured 2D triangle meshes to an RGBA image"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "Pillow>=9.1"]
+
+[tool.setuptools]
+packages = ["uvraster"]

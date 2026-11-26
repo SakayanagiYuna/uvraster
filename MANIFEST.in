@@ -1,0 +1,2 @@
+include examples/draw.py
+include tests/test_raster.py
